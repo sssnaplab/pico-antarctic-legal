@@ -1,4 +1,4 @@
-# Pico's Antarctic Adventure: public documents
+# Pico Antarctic: public documents
 
 - [Privacy policy](https://sssnaplab.github.io/pico-antarctic-legal/privacy.html)
 
